@@ -6,6 +6,7 @@ import EditProfilePage from '@/pages/EditProfilePage'
 import ChatPage from '@/pages/ChatPage'
 import ChangePasswordPage from '@/pages/ChangePasswordPage'
 import AddressManagementPage from '@/pages/AddressManagementPage'
+import OrderManagementPage from '@/pages/OrderManagementPage'
 import ErrorPage from '@/pages/ErrorPage'
 
 const ProfileRoutes = [
@@ -33,6 +34,10 @@ const ProfileRoutes = [
             {
                 path: 'tro-chuyen',
                 element: <ChatPage />
+            },
+            {
+                path: 'don-hang',
+                element: <OrderManagementPage />
             },
             {
                 path: 'dia-chi',
